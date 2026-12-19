@@ -1,0 +1,18 @@
+[
+  {
+    "ID": 1,
+    "Nama": "Abang Huda",
+    "Tipe": "Putra",
+    "Alamat": "taman duta, cimanggis depok",
+    "Harga": 500000,
+    "Fasilitas": [
+      "Dapur bersama",
+      "Kipas angin",
+      "AC"
+    ],
+    "Deskripsi": "suka banjir",
+    "Kontak": "085217099384",
+    "Foto": "foto_kos/0bb9e67f1dac426881273ab8f1bd0261.jpeg",
+    "Tanggal": "2026-12-19"
+  }
+]
